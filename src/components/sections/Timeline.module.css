@@ -1,0 +1,144 @@
+.tl {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: 120px repeat(12, minmax(0, 1fr));
+  gap: 8px 6px;
+  align-items: center;
+}
+.rowName {
+  grid-column: 1;
+  line-height: 1.2;
+}
+.rowName small {
+  display: block;
+  font-weight: 400;
+  opacity: 1;
+}
+.m1 {
+  grid-column: 2;
+}
+.m {
+  grid-row: 1;
+  text-align: center;
+  padding-bottom: 6px;
+  border-bottom: 3px solid var(--paper);
+}
+.s {
+  display: none;
+}
+/* empty corner above the row names: no rule, so the month rules start where the grid does */
+.m0 {
+  border-bottom-color: transparent;
+}
+.q {
+  grid-column: span 3;
+  height: 80px;
+  background-color: var(--pink);
+  background-image: var(--dots);
+  background-size: var(--dots-size);
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  /* quarters are buttons: tap one to see its months */
+  appearance: none;
+  border: 0;
+  border-radius: 0;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.q[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 3px var(--ink);
+}
+.q:active {
+  translate: 2px 2px;
+}
+/* months of the picked quarter: their rules turn pink */
+.mOn {
+  border-bottom-color: var(--pink);
+}
+
+.detail {
+  grid-column: 2 / 10;
+  margin: 6px 0 0;
+  max-width: none;
+}
+.yr {
+  grid-column: 10 / -1;
+  text-align: right;
+  margin-top: 6px;
+}
+
+/* reveal: hidden only once JS is on; the boot script's 2.5s fallback adds .reveal-all */
+:global(.js) .tl.armed .q {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+:global(.js) .tl.armed.in .q {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.25s ease-out,
+    transform 0.25s ease-out;
+  transition-delay: calc(var(--i) * 70ms);
+}
+:global(.js.reveal-all) .tl.armed .q {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  :global(.js) .tl.armed .q {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .tl {
+    grid-template-columns: 96px repeat(12, minmax(0, 1fr));
+  }
+  .f {
+    display: none;
+  }
+  .s {
+    display: inline;
+  }
+}
+@media (max-width: 600px) {
+  .tl {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 6px 3px;
+  }
+  .rowName {
+    grid-column: 1 / -1;
+    margin-top: 14px;
+  }
+  .m {
+    grid-row: auto;
+    padding-bottom: 4px;
+  }
+  .m0 {
+    display: none;
+  }
+  .m1 {
+    grid-column: auto;
+  }
+  .q {
+    height: 64px;
+    padding: 0 6px;
+  }
+  .detail {
+    grid-column: 1 / -1;
+    /* room for two lines, so the page doesn't jump when the detail fills in */
+    min-height: 2.6em;
+  }
+  .yr {
+    grid-column: 1 / -1;
+  }
+}

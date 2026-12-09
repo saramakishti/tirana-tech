@@ -1,0 +1,5 @@
+.dots {
+  position: absolute;
+  background-image: var(--dots);
+  background-size: var(--dots-size);
+}

@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "title": "Tirana x Tech · Talks and workshops in Tirana · 2027",
+    "description": "Tirana x Tech is a planned 2027 series of talks and hands-on workshops for people working in tech in Tirana. Get a reminder when the first event goes live."
+  },
+  "langSwitch": {
+    "label": "Language",
+    "en": "EN",
+    "sq": "AL",
+    "enName": "English",
+    "sqName": "Shqip"
+  },
+  "hero": {
+    "brand": "Tirana x Tech",
+    "tagline": null,
+    "headline": "Tirana, let's talk tech.",
+    "lead": "A new event series for people working in tech in Tirana, planned for 2027. Talks about real work. Workshops where you try things yourself.",
+    "ctaRemind": "Remind me",
+    "ctaInvolve": "Help make it happen",
+    "artLabel": "Two crossing ink bars, a pink one reading Tirana and a blue one reading Tech, overprinting where they meet",
+    "artTirana": "TIRANA · TIRANA · TIRANA · TIRANA",
+    "artTech": "TECH · TECH · TECH · TECH · TECH",
+    "sticker": null
+  },
+  "what": {
+    "kicker": "What happens",
+    "heading": "See how it's done. Give it a go.",
+    "talksTitle": "Talks",
+    "talksBody": "See what people are working on. The tools they use, the problems they've solved, and where AI fits into their day-to-day work.",
+    "workshopsTitle": "Workshops",
+    "workshopsBody": "Less watching, more doing. Get hands-on with new technologies and try things for yourself."
+  },
+  "who": {
+    "kicker": "Who it's for",
+    "heading": "Work in tech in Tirana? Pull up a chair.",
+    "roles": [
+      {
+        "label": "You build it",
+        "name": "Developers"
+      },
+      {
+        "label": "You shape it",
+        "name": "Designers"
+      },
+      {
+        "label": "You ship it",
+        "name": "PMs"
+      },
+      {
+        "label": "And the rest",
+        "name": "Everyone else in tech"
+      }
+    ]
+  },
+  "when": {
+    "kicker": "When",
+    "heading": "2027. Four events, if all goes to plan.",
+    "intro": "We're aiming for one event every quarter. Dates aren't set yet, and the plan might change.",
+    "timelineLabel": "Tentative 2027 timeline showing a goal of four events, one per quarter. Dates and frequency aren't confirmed.",
+    "monthsFull": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "monthsShort": [
+      "J",
+      "F",
+      "M",
+      "A",
+      "M",
+      "J",
+      "J",
+      "A",
+      "S",
+      "O",
+      "N",
+      "D"
+    ],
+    "rowName": "The plan",
+    "rowCount": "4 a year",
+    "quarters": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "quartersShort": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "note": "2027 · Tentative plan",
+    "pickHint": "Pick a quarter",
+    "quarterDetail": "{quarter} · {from}–{to} 2027 · Date not set yet"
+  },
+  "involve": {
+    "kicker": "Get involved",
+    "heading": "Good events don't make themselves.",
+    "body": "Tirana x Tech is still an idea we're working on. We're looking for people who'd like to help turn it into real talks and workshops.",
+    "speak": {
+      "label": "Talks and workshops",
+      "title": "Got something to show?",
+      "body": "Share what you've been working on, walk through a tool you use, or run a hands-on session.",
+      "button": "I'd like to speak",
+      "topic": "Speaking or running a workshop at Tirana x Tech"
+    },
+    "sponsor": {
+      "label": "Sponsors",
+      "title": "Help get it started.",
+      "body": "Interested in supporting the first Tirana x Tech events? We'd like to hear from you.",
+      "button": "I'd like to sponsor",
+      "topic": "Sponsoring Tirana x Tech"
+    },
+    "organize": {
+      "label": "Organizers",
+      "title": "Help put it together.",
+      "body": "Want to help plan the first events? There's still plenty to figure out.",
+      "button": "I'd like to help",
+      "topic": "Helping organize Tirana x Tech"
+    },
+    "contact": {
+      "label": "Say hello",
+      "writeTo": "Write to",
+      "withSubject": "with the subject",
+      "end": "Tell us a little about yourself.",
+      "quoteOpen": "“",
+      "quoteClose": "”"
+    }
+  },
+  "remind": {
+    "sticker": null,
+    "kicker": "Stay in the loop",
+    "heading": "Want a heads-up when it's happening?",
+    "body": "We're still figuring out the first event. Leave your email and we'll let you know when there's a date and something to sign up for.",
+    "emailLabel": "Your email",
+    "placeholder": "you@example.com",
+    "button": "Remind me",
+    "errEmpty": "Add your email so we know where to write.",
+    "errInvalid": "That email doesn't look right. Check it and try again.",
+    "doneLabel": "You're on the list",
+    "doneBefore": "We'll write to",
+    "doneAfter": "when Tirana x Tech goes live.",
+    "doneCalendar": "Calendar details will follow once dates are confirmed."
+  },
+  "footer": {
+    "left": "Tirana x Tech · Tirana · 2027",
+    "right": "Made for Tirana's tech community"
+  }
+}

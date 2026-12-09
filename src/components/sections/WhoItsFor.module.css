@@ -1,0 +1,60 @@
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.roles {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.roles li {
+  position: relative;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  padding: 22px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+.roles :global(.label) {
+  color: var(--blue);
+}
+/* role names sit on the body step of the type scale, set heavy */
+.roles b {
+  font-size: var(--body);
+  line-height: 1.2;
+  font-weight: 800;
+}
+.roles li.off {
+  transform: translate(24px, 12px) rotate(2deg);
+  background: var(--pink);
+}
+.roles li.off :global(.label) {
+  color: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+@media (max-width: 600px) {
+  .roles {
+    gap: 14px;
+  }
+  .roles li {
+    padding: 16px 14px 14px;
+    gap: 12px;
+  }
+  .roles li.off {
+    transform: translate(12px, 6px) rotate(2deg);
+  }
+}

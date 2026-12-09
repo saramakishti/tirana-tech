@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "title": "Tirana x Tech · Prezantime dhe workshop-e në Tiranë · 2027",
+    "description": "Tirana x Tech është një seri eventesh e planifikuar për 2027 me prezantime dhe workshop-e praktike për njerëzit që punojnë në industrinë e teknologjisë në Tiranë. Vendos emailin për t’u njoftuar kur të krijohet eventi i parë."
+  },
+  "langSwitch": {
+    "label": "Gjuha",
+    "en": "EN",
+    "sq": "AL",
+    "enName": "English",
+    "sqName": "Shqip"
+  },
+  "hero": {
+    "brand": "Tirana x Tech",
+    "tagline": null,
+    "headline": "Hajde flasim për tech.",
+    "lead": "Një seri e re eventesh për ata që punojnë në industrinë e teknologjisë në Tiranë, e planifikuar për 2027. Prezantime për punën e përditshme në tech, si dhe workshop-e ku i provon gjërat vetë.",
+    "ctaRemind": "Më njofto",
+    "ctaInvolve": "Ndihmo ta bëjmë realitet",
+    "artLabel": "Dy shirita boje që kryqëzohen: një rozë me shkrimin Tirana dhe një blu me shkrimin Tech, që mbivendosen aty ku takohen",
+    "artTirana": "TIRANA · TIRANA · TIRANA · TIRANA",
+    "artTech": "TECH · TECH · TECH · TECH · TECH",
+    "sticker": null
+  },
+  "what": {
+    "kicker": "Çfarë ndodh",
+    "heading": "Shiko si bëhet. Provoje vetë.",
+    "talksTitle": "Prezantime",
+    "talksBody": "Shiko me çfarë po merren të tjerët. Mjetet që përdorin, problemet që kanë zgjidhur dhe si e përdorin AI në punën e përditshme.",
+    "workshopsTitle": "Workshop-e",
+    "workshopsBody": "Më pak teori, më shumë praktikë. Eksperimento me teknologji të reja dhe provoji vetë."
+  },
+  "who": {
+    "kicker": "Për kë është",
+    "heading": "Punon në tech në Tiranë? Kemi një vend për ty.",
+    "roles": [
+      {
+        "label": "TI E NDËRTON",
+        "name": "Zhvillues"
+      },
+      {
+        "label": "TI I JEP FORMË",
+        "name": "Dizajnues"
+      },
+      {
+        "label": "TI E BËN REALITET",
+        "name": "Menaxherë produkti"
+      },
+      {
+        "label": "DHE TË TJERËT",
+        "name": "Çdokush që ka interes"
+      }
+    ]
+  },
+  "when": {
+    "kicker": "Kur",
+    "heading": "2027. Katër evente, nëse gjithçka shkon sipas planit.",
+    "intro": "Synojmë një event çdo tre muaj. Datat nuk janë caktuar ende dhe plani mund të ndryshojë.",
+    "timelineLabel": "Kalendar paraprak për 2027, me synimin për katër evente, nga një çdo tremujor. Datat dhe shpeshtësia nuk janë konfirmuar.",
+    "monthsFull": [
+      "Jan",
+      "Shk",
+      "Mar",
+      "Pri",
+      "Maj",
+      "Qer",
+      "Kor",
+      "Gus",
+      "Sht",
+      "Tet",
+      "Nën",
+      "Dhj"
+    ],
+    "monthsShort": [
+      "J",
+      "S",
+      "M",
+      "P",
+      "M",
+      "Q",
+      "K",
+      "G",
+      "S",
+      "T",
+      "N",
+      "D"
+    ],
+    "rowName": "Plani",
+    "rowCount": "4 në vit",
+    "quarters": [
+      "Tremujori 1",
+      "Tremujori 2",
+      "Tremujori 3",
+      "Tremujori 4"
+    ],
+    "quartersShort": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "note": "2027 · Plan paraprak",
+    "pickHint": "Zgjidh një tremujor",
+    "quarterDetail": "{quarter} · {from}–{to} 2027 · Data s'është caktuar ende"
+  },
+  "involve": {
+    "kicker": "Bëhu pjesë",
+    "heading": "Na ndihmo ta bëjmë realitet.",
+    "body": "Tirana x Tech është ende një ide që po merr formë. Po kërkojmë njerëz që duan të na ndihmojnë ta kthejmë në një seri të vërtetë eventesh.",
+    "speak": {
+      "label": "Prezantime dhe workshop-e",
+      "title": "Ke diçka për të treguar?",
+      "body": "Na trego me çfarë ke punuar së fundmi, prezanto një mjet që përdor ose drejto një workshop praktik.",
+      "button": "Dua të prezantoj",
+      "topic": "Prezantim ose workshop në Tirana x Tech"
+    },
+    "sponsor": {
+      "label": "Sponsorë",
+      "title": "Ndihmo të hedhim hapin e parë.",
+      "body": "Ke interes të mbështesësh eventet e para të Tirana x Tech? Do të donim të flisnim me ty.",
+      "button": "Dua të sponsorizoj",
+      "topic": "Sponsorizim për Tirana x Tech"
+    },
+    "organize": {
+      "label": "Organizatorë",
+      "title": "Na ndihmo ta organizojmë.",
+      "body": "Do të na ndihmosh të planifikojmë eventet e para? Kemi ende shumë gjëra për të menduar e përgatitur.",
+      "button": "Dua të ndihmoj",
+      "topic": "Ndihmë me organizimin e Tirana x Tech"
+    },
+    "contact": {
+      "label": "Na shkruaj",
+      "writeTo": "Na shkruaj në",
+      "withSubject": "me subjektin",
+      "end": "Na trego pak për veten.",
+      "quoteOpen": "“",
+      "quoteClose": "”"
+    }
+  },
+  "remind": {
+    "sticker": null,
+    "kicker": "Qëndro i informuar",
+    "heading": "Do të jesh ndër të parët që e merr vesh?",
+    "body": "Jemi ende duke planifikuar eventin e parë. Na lër emailin dhe do të të njoftojmë sapo të kemi një datë dhe të hapen regjistrimet.",
+    "emailLabel": "Emaili yt",
+    "placeholder": "you@example.com",
+    "button": "Më njofto",
+    "errEmpty": "Na lër emailin që të dimë ku të të shkruajmë.",
+    "errInvalid": "Ky email nuk duket i saktë. Kontrolloje edhe një herë.",
+    "doneLabel": "Je në listë",
+    "doneBefore": "Do të të shkruajmë në",
+    "doneAfter": "kur Tirana x Tech të jetë gati.",
+    "doneCalendar": "Detajet për kalendarin do t’i ndajmë sapo të konfirmohen datat."
+  },
+  "footer": {
+    "left": "Tirana x Tech · Tiranë · 2027",
+    "right": "Për komunitetin tech në Tiranë"
+  }
+}

@@ -1,0 +1,29 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 12px 22px;
+  background: var(--ink);
+  color: var(--paper);
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  box-shadow: var(--o) var(--o) 0 var(--pink);
+  font: 700 var(--body) / 1.2 var(--sans);
+  text-decoration: none;
+  cursor: pointer;
+}
+/* beats `.band-pink a { color: ink }` for link buttons */
+.btn.btn {
+  color: var(--paper);
+}
+.btn:active {
+  box-shadow: none;
+  transform: translate(4px, 4px);
+}
+:global(.band-pink) .btn {
+  box-shadow: 4px 4px 0 var(--blue);
+}
+:global(.band-pink) .btn:active {
+  box-shadow: none;
+}
